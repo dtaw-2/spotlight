@@ -40,7 +40,7 @@ const stylists = [
     },
 
 ]
-export default function navbar() {
+export default function Navbar() {
 
   const [query, setQuery] = useState("");
 
@@ -123,6 +123,11 @@ export default function navbar() {
               <button className="btn btn-white rounded-xl border">
                 <NavLink to="/register" className="text-black">
                   Register
+                </NavLink>
+              </button>
+              <button className="btn btn-white rounded-xl border">
+                <NavLink to="/stylist-register" className="text-black">
+                  Stylist Registration
                 </NavLink>
               </button>
             </nav>

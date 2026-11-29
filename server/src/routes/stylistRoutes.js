@@ -1,14 +1,13 @@
-//express router lets us keep the stylist seperate from the app.js
+// Express router keeps the stylist endpoints separate from the server setup.
 import { Router } from "express";
 
-//importing the controller functions that handle each request
 import {
     getAllStylists,
     getStylistById,
     createStylist,
     updateStylist,
     deleteStylist
-} from "../controllers/stylistsController.js";
+} from "../controllers/stylistController.js";
 
 const router = Router();
 
